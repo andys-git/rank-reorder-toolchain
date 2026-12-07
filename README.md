@@ -1,2 +1,50 @@
 # rank-reorder-toolchain
 Exploratory project for optimizing ways to achieve improved rank-to-hardware mapping. 
+
+
+rankopt/
+├── CMakeLists.txt
+├── README.md
+├── include/
+│   └── rankopt/
+├── src/
+│   ├── main.c
+│   ├── config/
+│   ├── experiment/
+│   ├── resources/
+│   │   ├── local.c
+│   │   └── slurm.c
+│   ├── topology/
+│   │   ├── discovery.c
+│   │   └── cost_model.c
+│   ├── profiling/
+│   │   ├── profile.c
+│   │   ├── sampling.c
+│   │   └── aggregation.c
+│   ├── mapping/
+│   │   ├── mapping.c
+│   │   └── greedy_swap.c
+│   ├── placement/
+│   │   └── rankfile.c
+│   ├── execution/
+│   │   ├── process.c
+│   │   └── openmpi.c
+│   └── results/
+├── profiler/
+│   ├── wrappers.c
+│   ├── communicator.c
+│   ├── recorder.c
+│   └── output.c
+├── tools/
+│   ├── topology_probe.c
+│   └── binding_probe.c
+├── benchmarks/
+│   └── synthetic/
+├── configs/
+│   ├── local.json
+│   └── cluster.json
+├── scripts/
+│   └── experiment.sbatch
+├── tests/
+├── results/
+└── docs/
