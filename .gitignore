@@ -88,3 +88,7 @@ rules.ninja
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Manual (TODO fix this)
+rank-reorder-toolchain/src/topology/build/
+rank-reorder-toolchain/src/topology/discovery-local/
