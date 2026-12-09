@@ -48,3 +48,15 @@ rankopt/
 ├── tests/
 ├── results/
 └── docs/
+
+## Libary and package requirements
+- `cmake`
+- `pkg-config`
+- `libhwloc-dev`
+- `hwloc`
+- `libjson-c-dev`
+- `build-essential`
+- `json-c`
+- `openmpi-bin`
+- `libopenmpi-dev`
+

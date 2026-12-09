@@ -1,0 +1,9 @@
+{
+    "same_slot": 0,
+    "shared_l3": 1,
+    "shared_numa": 2,
+    "same_package": 3,
+    "same_node": 4,
+    "different_node": 10,
+    "unknown": 4
+}

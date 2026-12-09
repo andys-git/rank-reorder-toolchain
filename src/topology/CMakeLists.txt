@@ -21,7 +21,9 @@ add_executable(rank-reorder-toolchain-topology
 )
 
 # Configure executable
-target_include_directories(rank-reorder-toolchain-topology PRIVATE include)
+target_include_directories(rank-reorder-toolchain-topology PRIVATE 
+    ../../include
+)
 
 target_compile_definitions(rank-reorder-toolchain-topology PRIVATE
     _POSIX_C_SOURCE=200809L
