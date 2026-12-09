@@ -93,3 +93,5 @@ Desktop.ini
 /src/topology/discovery-local/
 *.csv
 /calibration-local/
+/data/
+/results/

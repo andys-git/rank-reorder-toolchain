@@ -1,9 +1,13 @@
-cmake_minimum_required(VERSION 3.16)
+cmake_minimum_required(VERSION 3.18)
 
-project(rank-reorder-toolchain-topology LANGUAGES C)
-
-set(CMAKE_C_STANDARD 17)
-set(CMAKE_C_STANDARD_REQUIRED ON)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+    project(rrt_hardware_topology LANGUAGES C)
+    set(CMAKE_C_STANDARD 17)
+    set(CMAKE_C_STANDARD_REQUIRED ON)
+    set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
+    set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib")
+    set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib")
+endif()
 
 # Find dependencies
 find_package(PkgConfig REQUIRED)
@@ -21,7 +25,7 @@ add_executable(rank-reorder-toolchain-topology
 
 # Configure executable
 target_include_directories(rank-reorder-toolchain-topology PRIVATE 
-    ../../include
+    ../../common/include
 )
 
 target_compile_definitions(rank-reorder-toolchain-topology PRIVATE
