@@ -92,3 +92,4 @@ Desktop.ini
 # Manual (TODO fix this)
 /src/topology/discovery-local/
 *.csv
+/calibration-local/
