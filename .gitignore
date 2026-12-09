@@ -1,19 +1,97 @@
-CMakeLists.txt.user
+# CMake generated files
+CMakeLists.txt.user*
 CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
-Makefile
+CMakeFiles/
+CMakeScripts/
+Testing/
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
-_deps
+CPackConfig.cmake
+CPackSourceConfig.cmake
 CMakeUserPresets.json
+_deps/
+Makefile
 
-# CLion
-#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
-#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
-#  and can be added to the global gitignore or merged into this file.  For a more nuclear
-#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
-#cmake-build-*
+# Build directories
+build/
+build-*/
+build_*/
+cmake-build-*/
+out/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# Ninja build files
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.lib
+*.la
+
+# Executables
+*.exe
+*.out
+*.app
+*.elf
+*.bin
+
+# Debug and profiling files
+*.pdb
+*.ilk
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+
+# IDE and editor files
+.vscode/
+.idea/
+.vs/
+.cache/
+*.user
+*.suo
+*.swp
+*.swo
+*~
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Manual (TODO fix this)
+/src/topology/discovery-local/
+*.csv
+/calibration-local/
+/data/
+/results/
